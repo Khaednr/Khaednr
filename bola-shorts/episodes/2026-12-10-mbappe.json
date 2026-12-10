@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-10-mbappe",
+  "brand": "@taktik.tipsi",
+  "title": "Mbappe pecahin rekor Messi & Ronaldo di Emirates",
+  "caption": "88 detik doang buat Mbappe bobol Arsenal 🤯 Dan malam itu dia pecahin rekor Messi & Ronaldo sekaligus. Menurut kamu, udah setara belum? Jawab di komen!",
+  "hashtags": [
+    "#bola",
+    "#mbappe",
+    "#realmadrid",
+    "#ligachampions",
+    "#beritabola",
+    "#fyp"
+  ],
+  "sources": [
+    {
+      "name": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261210120750-142-1437153/mbappe-pecahkan-rekor-ronaldo-messi-usai-borong-gol-ke-gawang-arsenal"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "88 detik, itu cukup buat Mbappe bobol gawang Arsenal.",
+      "hl": [
+        "88",
+        "detik",
+        "Arsenal"
+      ],
+      "visual": {
+        "image": "assets/illustrations/striker_celebrate.png",
+        "crop": "square",
+        "focus": 0.5
+      },
+      "sticker": {
+        "text": "88 DETIK!",
+        "rot": -7,
+        "pos": "tr"
+      }
+    },
+    {
+      "text": "Dan malam itu, dia pecahin rekor Messi dan Ronaldo sekaligus.",
+      "hl": [
+        "rekor",
+        "Messi",
+        "Ronaldo"
+      ],
+      "visual": {
+        "image": "assets/illustrations/stadium_goal.png",
+        "crop": "square",
+        "focus": 0.8
+      },
+      "sticker": {
+        "text": "REKOR PECAH!",
+        "rot": 6,
+        "pos": "tl",
+        "color": "#FF3B30"
+      }
+    },
+    {
+      "text": "Real Madrid menang 4-2, di kandang Arsenal sendiri.",
+      "hl": [
+        "4-2",
+        "Madrid"
+      ],
+      "visual": {
+        "card": {
+          "kind": "score",
+          "tag": "Liga Champions • 9 Des 2026",
+          "home": "Real Madrid",
+          "away": "Arsenal",
+          "hs": 4,
+          "as": 2,
+          "note": "Emirates Stadium"
+        }
+      }
+    },
+    {
+      "text": "Mbappe cetak dua gol, yang kedua di menit ke-19.",
+      "hl": [
+        "dua",
+        "ke-19"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Mbappe vs Arsenal",
+          "big": "2",
+          "sub": "gol",
+          "note": "menit 2 (88 detik) & menit 19"
+        }
+      }
+    },
+    {
+      "text": "Total, dia sekarang punya 78 gol di Liga Champions.",
+      "hl": [
+        "78",
+        "gol"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Total gol Mbappe",
+          "big": "78",
+          "sub": "gol Liga Champions",
+          "note": "melewati rekor Messi"
+        }
+      }
+    },
+    {
+      "text": "Itu melewati Messi, yang punya 77 gol sebelum umur 28.",
+      "hl": [
+        "Messi",
+        "77",
+        "28"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Rekor Messi sebelum umur 28",
+          "big": "77",
+          "sub": "gol Liga Champions",
+          "note": "dipecahkan Mbappe"
+        }
+      }
+    },
+    {
+      "text": "Bukan cuma itu, Mbappe gol atau assist di 12 laga Liga Champions beruntun.",
+      "hl": [
+        "12",
+        "beruntun"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Rekor baru Mbappe",
+          "big": "12",
+          "sub": "laga gol / assist beruntun",
+          "note": "Liga Champions"
+        }
+      }
+    },
+    {
+      "text": "Rekor Ronaldo cuma 11 laga, di tahun 2018.",
+      "hl": [
+        "Ronaldo",
+        "11"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Rekor lama Ronaldo",
+          "big": "11",
+          "sub": "laga beruntun (2018)",
+          "note": "kalah dari Mbappe"
+        }
+      }
+    },
+    {
+      "text": "Vinicius pernah menyamainya tahun 2023, tapi Mbappe sudah lewat.",
+      "hl": [
+        "Vinicius",
+        "2023",
+        "lewat"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Vinicius nyamain rekor Ronaldo",
+          "big": "2023",
+          "sub": "tapi Mbappe sudah lewat",
+          "size": 400
+        }
+      }
+    },
+    {
+      "text": "Madrid sekarang puncak klasemen, enam laga, enam kemenangan.",
+      "hl": [
+        "puncak",
+        "enam"
+      ],
+      "visual": {
+        "card": {
+          "kind": "stat",
+          "tag": "Puncak klasemen fase liga",
+          "big": "18",
+          "sub": "poin • 6 laga 6 menang",
+          "note": "Real Madrid"
+        }
+      }
+    },
+    {
+      "text": "Menurut kamu, Mbappe sudah setara Messi dan Ronaldo? Jawab di komen!",
+      "hl": [
+        "Messi",
+        "Ronaldo",
+        "komen!"
+      ],
+      "visual": {
+        "image": "assets/illustrations/striker_celebrate.png",
+        "crop": "square",
+        "focus": 0.5
+      },
+      "sticker": {
+        "text": "JAWAB DI KOMEN!",
+        "rot": -4,
+        "pos": "c",
+        "size": 84
+      }
+    }
+  ]
+}
