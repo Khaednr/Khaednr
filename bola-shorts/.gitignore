@@ -2,3 +2,12 @@ out/
 __pycache__/
 *.pyc
 assets/bgm.mp3
+node_modules/
+remotion/node_modules/
+remotion/props.json
+remotion/public/ep/
+remotion/public/photos/
+remotion/public/broll/
+remotion/public/grain.png
+assets/broll/*.mp4
+assets/photos/**/*.jpg
